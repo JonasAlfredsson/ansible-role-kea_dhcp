@@ -14,8 +14,14 @@ liking. The services available are:
 
 # Installation
 
-This repository does not have any dependencies, so just move into your `roles/`
-folder and run the following:
+The role uses the `community.docker` collection. If it is missing from your
+controller, install a release compatible with your Ansible version:
+
+```bash
+ansible-galaxy collection install community.docker
+```
+
+Move into your `roles/` folder and run the following:
 
 ```bash
 git clone git@github.com:JonasAlfredsson/ansible-role-kea_dhcp.git kea
